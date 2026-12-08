@@ -1,0 +1,758 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 0.0,
+        "y": 0.176
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 5.045544812487096e-17,
+        "y": 1.0
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "prevControl": {
+        "x": 0.25,
+        "y": 1.0
+      },
+      "nextControl": {
+        "x": 0.353,
+        "y": 1.0
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.353,
+        "y": 1.0
+      },
+      "prevControl": {
+        "x": 0.603,
+        "y": 1.0
+      },
+      "nextControl": {
+        "x": 0.5895572866334411,
+        "y": 0.919125713971473
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.47,
+        "y": 0.96
+      },
+      "prevControl": {
+        "x": 0.72,
+        "y": 0.96
+      },
+      "nextControl": {
+        "x": 0.6467766952966371,
+        "y": 0.7832233047033633
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.51,
+        "y": 0.92
+      },
+      "prevControl": {
+        "x": 0.76,
+        "y": 0.92
+      },
+      "nextControl": {
+        "x": 0.6252474570569003,
+        "y": 0.6981486451654669
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.55,
+        "y": 0.843
+      },
+      "prevControl": {
+        "x": 0.8,
+        "y": 0.843
+      },
+      "nextControl": {
+        "x": 0.55,
+        "y": 0.593
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.55,
+        "y": 0.764
+      },
+      "prevControl": {
+        "x": 0.8,
+        "y": 0.764
+      },
+      "nextControl": {
+        "x": 0.43592083810093113,
+        "y": 0.5415456342968158
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.51,
+        "y": 0.686
+      },
+      "prevControl": {
+        "x": 0.76,
+        "y": 0.686
+      },
+      "nextControl": {
+        "x": 0.33099996509498975,
+        "y": 0.5114749659676151
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.47,
+        "y": 0.647
+      },
+      "prevControl": {
+        "x": 0.72,
+        "y": 0.647
+      },
+      "nextControl": {
+        "x": 0.2334427133665589,
+        "y": 0.566125713971473
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.353,
+        "y": 0.607
+      },
+      "prevControl": {
+        "x": 0.603,
+        "y": 0.607
+      },
+      "nextControl": {
+        "x": 0.0,
+        "y": 0.607
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.0,
+        "y": 0.607
+      },
+      "prevControl": {
+        "x": 0.25,
+        "y": 0.607
+      },
+      "nextControl": {
+        "x": 0.275,
+        "y": 0.607
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.275,
+        "y": 0.607
+      },
+      "prevControl": {
+        "x": 0.525,
+        "y": 0.607
+      },
+      "nextControl": {
+        "x": 0.55,
+        "y": 0.17600000000000005
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.55,
+        "y": 0.176
+      },
+      "prevControl": {
+        "x": 0.8,
+        "y": 0.176
+      },
+      "nextControl": {
+        "x": 0.981,
+        "y": 0.7249999999999999
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.981,
+        "y": 0.725
+      },
+      "prevControl": {
+        "x": 1.2309999999999999,
+        "y": 0.725
+      },
+      "nextControl": {
+        "x": 0.7579754881500554,
+        "y": 0.6120395329591191
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.904,
+        "y": 0.686
+      },
+      "prevControl": {
+        "x": 1.154,
+        "y": 0.686
+      },
+      "nextControl": {
+        "x": 0.7261150197090378,
+        "y": 0.5103385819626748
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.824,
+        "y": 0.607
+      },
+      "prevControl": {
+        "x": 1.0739999999999998,
+        "y": 0.607
+      },
+      "nextControl": {
+        "x": 0.7449430584957906,
+        "y": 0.3698291754873715
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.785,
+        "y": 0.49
+      },
+      "prevControl": {
+        "x": 1.0350000000000001,
+        "y": 0.49
+      },
+      "nextControl": {
+        "x": 0.785,
+        "y": 0.24
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.785,
+        "y": 0.411
+      },
+      "prevControl": {
+        "x": 1.0350000000000001,
+        "y": 0.411
+      },
+      "nextControl": {
+        "x": 0.8640569415042093,
+        "y": 0.17382917548737148
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.824,
+        "y": 0.294
+      },
+      "prevControl": {
+        "x": 1.0739999999999998,
+        "y": 0.294
+      },
+      "nextControl": {
+        "x": 1.0018849802909624,
+        "y": 0.11833858196267477
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.904,
+        "y": 0.215
+      },
+      "prevControl": {
+        "x": 1.154,
+        "y": 0.215
+      },
+      "nextControl": {
+        "x": 1.1270245118499445,
+        "y": 0.10203953295911894
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.981,
+        "y": 0.176
+      },
+      "prevControl": {
+        "x": 1.2309999999999999,
+        "y": 0.176
+      },
+      "nextControl": {
+        "x": 1.2309999999999999,
+        "y": 0.176
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.099,
+        "y": 0.176
+      },
+      "prevControl": {
+        "x": 1.349,
+        "y": 0.176
+      },
+      "nextControl": {
+        "x": 1.322606797749979,
+        "y": 0.2878033988749894
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.177,
+        "y": 0.215
+      },
+      "prevControl": {
+        "x": 1.427,
+        "y": 0.215
+      },
+      "nextControl": {
+        "x": 1.3537766952966368,
+        "y": 0.39177669529663695
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.256,
+        "y": 0.294
+      },
+      "prevControl": {
+        "x": 1.506,
+        "y": 0.294
+      },
+      "nextControl": {
+        "x": 1.3332255640874757,
+        "y": 0.5317734473219647
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.294,
+        "y": 0.411
+      },
+      "prevControl": {
+        "x": 1.544,
+        "y": 0.411
+      },
+      "nextControl": {
+        "x": 1.294,
+        "y": 0.661
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.294,
+        "y": 0.49
+      },
+      "prevControl": {
+        "x": 1.544,
+        "y": 0.49
+      },
+      "nextControl": {
+        "x": 1.2167744359125243,
+        "y": 0.7277734473219648
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.256,
+        "y": 0.607
+      },
+      "prevControl": {
+        "x": 1.506,
+        "y": 0.607
+      },
+      "nextControl": {
+        "x": 1.0792233047033633,
+        "y": 0.783776695296637
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.177,
+        "y": 0.686
+      },
+      "prevControl": {
+        "x": 1.427,
+        "y": 0.686
+      },
+      "nextControl": {
+        "x": 0.9533932022500209,
+        "y": 0.7978033988749893
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.099,
+        "y": 0.725
+      },
+      "prevControl": {
+        "x": 1.349,
+        "y": 0.725
+      },
+      "nextControl": {
+        "x": 0.849,
+        "y": 0.725
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.981,
+        "y": 0.725
+      },
+      "prevControl": {
+        "x": 1.2309999999999999,
+        "y": 0.725
+      },
+      "nextControl": {
+        "x": 2.0,
+        "y": 1.0
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 2.0,
+        "y": 1.0
+      },
+      "prevControl": {
+        "x": 2.25,
+        "y": 1.0
+      },
+      "nextControl": {
+        "x": 2.0,
+        "y": 0.17599999999999993
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 2.0,
+        "y": 0.176
+      },
+      "prevControl": {
+        "x": 2.25,
+        "y": 0.176
+      },
+      "nextControl": {
+        "x": 2.0,
+        "y": 0.607
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 2.0,
+        "y": 0.607
+      },
+      "prevControl": {
+        "x": 2.25,
+        "y": 0.607
+      },
+      "nextControl": {
+        "x": 1.8243528338466926,
+        "y": 0.7848990528988629
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.922,
+        "y": 0.686
+      },
+      "prevControl": {
+        "x": 2.1719999999999997,
+        "y": 0.686
+      },
+      "nextControl": {
+        "x": 1.6978285604251706,
+        "y": 0.796666913207827
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.843,
+        "y": 0.725
+      },
+      "prevControl": {
+        "x": 2.093,
+        "y": 0.725
+      },
+      "nextControl": {
+        "x": 1.593,
+        "y": 0.725
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.725,
+        "y": 0.725
+      },
+      "prevControl": {
+        "x": 1.975,
+        "y": 0.725
+      },
+      "nextControl": {
+        "x": 1.5019754881500553,
+        "y": 0.6120395329591194
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.648,
+        "y": 0.686
+      },
+      "prevControl": {
+        "x": 1.898,
+        "y": 0.686
+      },
+      "nextControl": {
+        "x": 1.4701150197090378,
+        "y": 0.5103385819626745
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.568,
+        "y": 0.607
+      },
+      "prevControl": {
+        "x": 1.818,
+        "y": 0.607
+      },
+      "nextControl": {
+        "x": 1.4907744359125243,
+        "y": 0.36922655267803517
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.53,
+        "y": 0.49
+      },
+      "prevControl": {
+        "x": 1.78,
+        "y": 0.49
+      },
+      "nextControl": {
+        "x": 1.53,
+        "y": 0.24
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.53,
+        "y": 0.411
+      },
+      "prevControl": {
+        "x": 1.78,
+        "y": 0.411
+      },
+      "nextControl": {
+        "x": 1.6072255640874757,
+        "y": 0.1732265526780352
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.568,
+        "y": 0.294
+      },
+      "prevControl": {
+        "x": 1.818,
+        "y": 0.294
+      },
+      "nextControl": {
+        "x": 1.7458849802909622,
+        "y": 0.11833858196267455
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.648,
+        "y": 0.215
+      },
+      "prevControl": {
+        "x": 1.898,
+        "y": 0.215
+      },
+      "nextControl": {
+        "x": 1.8710245118499444,
+        "y": 0.10203953295911919
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.725,
+        "y": 0.176
+      },
+      "prevControl": {
+        "x": 1.975,
+        "y": 0.176
+      },
+      "nextControl": {
+        "x": 1.975,
+        "y": 0.176
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.843,
+        "y": 0.176
+      },
+      "prevControl": {
+        "x": 2.093,
+        "y": 0.176
+      },
+      "nextControl": {
+        "x": 2.067171439574829,
+        "y": 0.2866669132078271
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.922,
+        "y": 0.215
+      },
+      "prevControl": {
+        "x": 2.1719999999999997,
+        "y": 0.215
+      },
+      "nextControl": {
+        "x": 2.0976471661533074,
+        "y": 0.3928990528988627
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 2.0,
+        "y": 0.294
+      },
+      "prevControl": {
+        "x": 2.25,
+        "y": 0.294
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 1.0,
+    "maxAcceleration": 1.0,
+    "maxAngularVelocity": 360.0,
+    "maxAngularAcceleration": 540.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0.0,
+    "rotation": 0.0
+  },
+  "reversed": false,
+  "folder": null,
+  "idealStartingState": {
+    "velocity": 0.0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": true
+}
