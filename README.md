@@ -32,3 +32,34 @@ Check this post for major changes: https://docs.wpilib.org/en/latest/docs/yearly
 ### Known Issues
 - [Romi/XRP Accelerometer no longer accessible](https://github.com/wpilibsuite/allwpilib/issues/9456)
 - [XRP Encoder not responding](https://github.com/wpilibsuite/allwpilib/pull/9095)
+
+### XRP Details
+
+Wi-Fi SSID: whoopie
+
+XRP Web UI: http://192.168.42.1:5000/
+
+### Notes and Findings
+<details>
+<summary>
+Power cycle to troubleshoot connection issue over USB
+</summary>
+While the XRP is plugged into USB, press the `RESET` button to reboot the chip.
+To perform a full power drain, flip the power switch OFF.
+Unplug both the power and USB-C cables and wait for 5 seconds.
+Plug in only USB-C and flip the switch ON.
+`PICODISK` should appear in Thunar and the XRP Wi-Fi network should be detected.
+</details>
+
+<details>
+<summary>
+Fix Linux NetworkManager "No Internet" drop
+</summary>
+Open Advanced Network Configuration (`nm-connection-editor`) from XFCE Application Finder.
+Double-click `whoopie`.
+
+- General tab: set the automatic connectivitiy priority to 10.
+- IPv6 Settings tab: change Method to Disabled.
+
+Click Save (note: requires the correct password to be entered in the Wi-Fi Security tab)
+</details>
