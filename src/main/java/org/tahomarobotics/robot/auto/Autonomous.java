@@ -55,10 +55,6 @@ public final class Autonomous {
 
     firstPathChooser.addDefault(NOTHING, NOTHING);
     firstPathChooser.add("1 Meter Forward", "1 Meter Forward");
-    firstPathChooser.add("Matthew", "Matthew");
-    firstPathChooser.add("Maya", "Maya");
-    firstPathChooser.add("Rod", "Rod");
-    firstPathChooser.add("Roxie", "Roxie");
 
     secondPathChooser.addDefault(NOTHING, NOTHING);
 
